@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8081:80"
+    # To use your own login, set these (hash from PHP's password_hash()):
+    # environment:
+    #   ADMIN_USER: admin
+    #   ADMIN_PASSWORD_HASH: "$$2y$$10$$..."

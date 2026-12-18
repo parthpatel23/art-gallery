@@ -1,0 +1,7 @@
+Options -Indexes
+RedirectMatch 404 ^/(includes|sample-art)(/|$)
+RedirectMatch 404 /(Dockerfile|docker-compose\.yml|README\.md|uploads\.ini)$
+RedirectMatch 404 /\.(?!htaccess$)
+<Files ".htaccess">
+    Require all denied
+</Files>

@@ -1,0 +1,6 @@
+# Keep the sample artwork, ignore anything uploaded while testing
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/sample-*
+.DS_Store
+Thumbs.db
